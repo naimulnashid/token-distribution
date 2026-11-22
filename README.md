@@ -6,6 +6,8 @@
 
 A Claude Code mod that adds a **Tokens** pane beside the chat. It splits the session's tokens into input, output, cache read, cache write 5m and cache write 1h, and counts down how long each prompt cache tier stays warm.
 
+> **Status:** in active development, built for my own setup. It uses Claude Code's early-access mod API, so a Claude Code update can break the pane until a new version of the mod follows.
+
 ## Screenshots
 
 <picture>
